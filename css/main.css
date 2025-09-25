@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+------------------
+Template Name: One Page Parallax
+Author: PR
+Author Email: pritomrabidas42@gmail.com
+Version: 1.00
+----------------
+
+----------------
+Table of Content
+----------------
+1.Preloader Part
+2.Team Part
+3.Scroll Part
+4.Work Part 
+5.overflowScroll Part
+
+*/
+
+
+html {
+    scroll-behavior: smooth; 
+}
+section{
+    overflow: hidden;
+}
+
+/*------------------Preloader-------*/
+#preloader {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loader {
+    height: 6%;
+    aspect-ratio: 2.5;
+    --_g: no-repeat radial-gradient(farthest-side,#09c0f7 90%,#0000);
+    background: var(--_g), var(--_g), var(--_g), var(--_g);
+    background-size: 20% 50%;
+    animation: l44 1s infinite linear alternate; 
+  }
+  @keyframes l44 {
+    0%,
+    5%    {background-position: calc(0*100%/3) 50% ,calc(1*100%/3) 50% ,calc(2*100%/3) 50% ,calc(3*100%/3) 50% }
+    12.5% {background-position: calc(0*100%/3) 0   ,calc(1*100%/3) 50% ,calc(2*100%/3) 50% ,calc(3*100%/3) 50% }
+    25%   {background-position: calc(0*100%/3) 0   ,calc(1*100%/3) 0   ,calc(2*100%/3) 50% ,calc(3*100%/3) 50% }
+    37.5% {background-position: calc(0*100%/3) 100%,calc(1*100%/3) 0   ,calc(2*100%/3) 0   ,calc(3*100%/3) 50% }
+    50%   {background-position: calc(0*100%/3) 100%,calc(1*100%/3) 100%,calc(2*100%/3) 0   ,calc(3*100%/3) 0   }
+    62.5% {background-position: calc(0*100%/3) 50% ,calc(1*100%/3) 100%,calc(2*100%/3) 100%,calc(3*100%/3) 0   }
+    75%   {background-position: calc(0*100%/3) 50% ,calc(1*100%/3) 50% ,calc(2*100%/3) 100%,calc(3*100%/3) 100%}
+    87.5% {background-position: calc(0*100%/3) 50% ,calc(1*100%/3) 50% ,calc(2*100%/3) 50% ,calc(3*100%/3) 100%}
+    95%,
+    100%  {background-position: calc(0*100%/3) 50% ,calc(1*100%/3) 50% ,calc(2*100%/3) 50% ,calc(3*100%/3) 50% }
+  }
+/*----------------Preloader Part End---------*/
+/*------------------Team-------*/
+.item{
+    margin: 0 15px;
+}
+.slick-dots li button{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #6a7382;
+}
+.slick-dots{
+    justify-content: center;
+    display: flex;
+    padding-top: 40px;
+    gap: 10px;
+    font-size: 0px;
+}
+.slick-dots .slick-active button{
+    background: #1bb3c7;
+}
+/*---------Team Part End---------*/
+/*------------------Scroll Back To Top Button start------*/
+
+#scrollBtn {
+    display: none; 
+    position: fixed; 
+    bottom: 60px; 
+    right: 30px; 
+    z-index: 10; 
+    border: none; 
+    outline: none; 
+    background-color: #333333; 
+    color: white; 
+    cursor: pointer; 
+    padding: 7px 10px; 
+    border-radius: 7px; 
+    font-size: 18px; 
+}
+  
+#scrollBtn:hover {
+    background-color: rgba(12, 168, 220, 0.934); 
+}
+/*---------Scroll Back To Top Button Part End---------*/
+/*-------------Work Part Start---------*/
+
+#lightgallery a {
+    display: block;
+}
+
+#lightgallery img {
+    width: 100%;
+    height: auto;
+    cursor: zoom-out;
+}
+
+.lg-toolbar .lg-icon {
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.lg-toolbar .lg-icon:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+/*-------------Work Part End---------*/
+/*-------------overflowScroll----*/
+
+::-webkit-scrollbar{
+    width: 9px;
+}
+::-webkit-scrollbar-track{
+    background: #edf4fc;
+}
+::-webkit-scrollbar-thumb{
+    background: #1bb3c7;
+    border: 2px solid transparent;
+}
+/*---------overflowScroll Part End---------*/
